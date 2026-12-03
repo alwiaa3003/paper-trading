@@ -1,5 +1,7 @@
 # Ledger — Paper Trading / Virtual Portfolio
 
+**Live demo:** https://paper-trading-rust.vercel.app
+
 A full-stack paper trading simulator: risk-free trading with virtual cash and
 live-simulated market prices. Built with the MERN stack.
 
